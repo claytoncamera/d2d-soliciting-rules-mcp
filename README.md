@@ -1,12 +1,14 @@
 # d2d-soliciting-rules-mcp
 
+[![d2d-soliciting-rules-mcp MCP server](https://glama.ai/mcp/servers/claytoncamera/d2d-soliciting-rules-mcp/badges/score.svg)](https://glama.ai/mcp/servers/claytoncamera/d2d-soliciting-rules-mcp)
+
 Read-only MCP (Model Context Protocol) server for the **U.S. Municipal Door-to-Door Soliciting Rules Dataset** by KnockFiber Research.
 
 - Canonical dataset: https://www.knockfiber.com/research/door-to-door-soliciting-rules
 - Zenodo concept DOI: https://doi.org/10.5281/zenodo.25432126
 - License: CC BY 4.0 (dataset and bundled data file)
 
-Status: source published on GitHub. Not deployed as a remote server and not yet listed in any MCP registry.
+Status: published on GitHub, listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=d2d-soliciting-rules-mcp) as `io.github.claytoncamera/d2d-soliciting-rules-mcp` (v1.0.0) and on [Glama](https://glama.ai/mcp/servers/claytoncamera/d2d-soliciting-rules-mcp). Not deployed as a remote server.
 
 ## What it does
 
@@ -59,13 +61,19 @@ Starts the server as a subprocess and exercises initialize, ping, tools/list and
 - test_server.py: end-to-end stdio test
 - pyproject.toml: packaging metadata (no dependencies)
 - server.json: metadata for the official MCP Registry (io.github.claytoncamera/d2d-soliciting-rules-mcp)
+- glama.json: Glama maintainer claim metadata
 - data/us-d2d-soliciting-rules.json: bundled dataset
 - LICENSE: CC BY 4.0
+
+## Glama listing
+
+Listed on Glama: https://glama.ai/mcp/servers/claytoncamera/d2d-soliciting-rules-mcp
+
+On the listing you can browse the server's 4 tools and check its quality score, and test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
 
 ## Possible next steps
 
 1. Host a remote (Streamable HTTP) version, read-only, on existing infrastructure.
-2. List it in the official MCP Registry under a KnockFiber-only namespace.
 
 ## Refreshing the data
 
