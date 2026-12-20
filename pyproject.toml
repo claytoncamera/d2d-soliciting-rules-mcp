@@ -1,0 +1,18 @@
+[project]
+name = "knockfiber-d2d-soliciting-rules-mcp"
+version = "1.0.0"
+description = "Read-only MCP server for the KnockFiber Research U.S. Municipal Door-to-Door Soliciting Rules Dataset (CC BY 4.0)."
+readme = "README.md"
+license = { text = "CC-BY-4.0" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+d2d-soliciting-rules-mcp = "server:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server"]
