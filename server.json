@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.claytoncamera/d2d-soliciting-rules-mcp",
+  "title": "KnockFiber D2D Soliciting Rules",
+  "description": "Read-only MCP lookup for U.S. municipal door-to-door soliciting rules in 426 towns, 40 states.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/claytoncamera/d2d-soliciting-rules-mcp",
+  "repository": {
+    "url": "https://github.com/claytoncamera/d2d-soliciting-rules-mcp",
+    "source": "github"
+  }
+}

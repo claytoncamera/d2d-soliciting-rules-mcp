@@ -58,6 +58,7 @@ Starts the server as a subprocess and exercises initialize, ping, tools/list and
 - server.py: the MCP server
 - test_server.py: end-to-end stdio test
 - pyproject.toml: packaging metadata (no dependencies)
+- server.json: metadata for the official MCP Registry (io.github.claytoncamera/d2d-soliciting-rules-mcp)
 - data/us-d2d-soliciting-rules.json: bundled dataset
 - LICENSE: CC BY 4.0
 
